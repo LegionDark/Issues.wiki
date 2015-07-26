@@ -24,10 +24,6 @@
 
 * Occasionally deals severe damage
 
-* ST20 (Zombie)  {EFFECT}
-
-* Encumbrance (and other equip blocking effects) {EEFECT}
-
 *Pretty much EVERY JA Duration (including the many JA's that arent coded)
 
 * Regen Duration
