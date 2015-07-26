@@ -24,50 +24,50 @@
 
 * Occasionally deals severe damage
 
-*Pretty much EVERY JA Duration (including the many JA's that arent coded)
+* Pretty much EVERY JA Duration (including the many JA's that arent coded)
 
 * Regen Duration
 
 * Refresh Duration
 
-*Converts % of elemental magic damage dealt to MP
+* Converts % of elemental magic damage dealt to MP
 
-*Conserve MP
+* Conserve MP
 
-*SA/TA Damage
+* SA/TA Damage
 
-*Shield Mastery
+* Shield Mastery
 
-*Occasionally boosts TP when damaged
+* Occasionally boosts TP when damaged
 
-*Avatar iLV
+* Avatar iLV
 
-*Avatar: "Blood Pact" ability damage 
+* Avatar: "Blood Pact" ability damage 
 
-*Chance to learn blue magic
+* Chance to learn blue magic
 
-*Quick Draw
+* Quick Draw
 
-*Enhances 2 hour effects / duration
+* Enhances 2 hour effects / duration
 
-*Tactical Guard
+* Tactical Guard
 
-*Perfect Counter
+* Perfect Counter
 
-*Elemental magic recast delay (well really need one for all types)
+* Elemental magic recast delay (well really need one for all types)
 
-*Attack occasionally varies with HP
+* Attack occasionally varies with HP
 
-*Dread Spikes” potency
+* Dread Spikes” potency
 
-*Mitigates damage taken based on enmity
+* Mitigates damage taken based on enmity
 
-*Bounty Shot
+* Bounty Shot
 
-*Enhances “Sekkanoki” effect
+* Enhances “Sekkanoki” effect
 
-*Elemental ninjutsu damage
+* Elemental ninjutsu damage
 
-*Blood Boon
+* Blood Boon
 
-*Restraint
+* Restraint
