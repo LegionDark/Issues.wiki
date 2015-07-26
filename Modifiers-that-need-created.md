@@ -10,8 +10,6 @@
 
 * cure to mp%
 
-* "Cure" spellcasting time -%
-
 * Blue magic casting time -%
 
 * Stoneskin Casting Time -%
