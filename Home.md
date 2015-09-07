@@ -1,4 +1,4 @@
-# Main index of stuff
+# LegionDS developer wiki - Main index of stuff
 
 ***
 
