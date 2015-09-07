@@ -1,3 +1,3 @@
 
-[LegionDS homepage](http://legiondark.com/)
-[LegionDS user wiki](http://wiki.legiondark.com/)
+[LegionDark Homepage](http://legiondark.com/)
+[LegionDark User Wiki](http://wiki.legiondark.com/)
