@@ -1,4 +1,4 @@
-# LegionDS developer wiki : <br> Main index of stuff
+# LegionDark Developer Wiki : <br> Main index of stuff
 _Not to be confused with the **[user wiki](http://wiki.legiondark.com/)**_
 <br>
 
